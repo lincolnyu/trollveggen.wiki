@@ -1,0 +1,1 @@
+A Windows Store C# class library that provides modules that deal with type registration and resolving, module loading and some other similar day-to-day programming chores.
